@@ -17,13 +17,17 @@
 |`email`|`string`|Email address|
 |`password`|`string`|Password|
 |`userType`|`string`|User type|
-* userType field must be one of following:
-
+**userType field must be one of following:**
+* attendee
+* presenter
+* teacher
 
 *Example:*
 ```json
 {
-    "key": "value"
+    "email": "teacher@example.com",
+    "password": "password",
+    "userType": "teacher"
 }
 ```
 
@@ -31,12 +35,16 @@
 `Status: 200 OK`
 
 ### Header
-*None*
+|Name|Value|Description|
+|----|-----|-----------|
+|`Authorization`|`Bearer %JWT%`|Authorization JSON Web Token|
 
 ### Body
-
 ```json
 {
-    "key": "value"
+    "_id": "559c1312d3c42e680136e7c2",
+    "email": "teacher@example.com",
+    "userType": "teacher",
+    "teacher": "56b22a701e9093505c46981f",
 }
 ```
