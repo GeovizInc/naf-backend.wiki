@@ -31,6 +31,10 @@
     "_id": "56b22a701e9093505c46981f",
     "name": "teacher name",
     "description": "teacher description",
-    "imageLink": "teacher image link"
+    "imageLink": "teacher image link",
+    "presenter": {
+        _id: "56b22a701e9018305c46981f",
+        name: "presenter name"
+    }
 }
 ```
