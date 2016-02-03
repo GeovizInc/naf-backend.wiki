@@ -1,9 +1,13 @@
 #Auth
 
 ##[Check Email](check-email)
+Check if an email is registered
 
-##Register
+##[Register](register)
+Register a new user
 
-##Login
+##[Login](login)
+Log in
 
-##Change Password
+##[Change Password](change password)
+Change password
