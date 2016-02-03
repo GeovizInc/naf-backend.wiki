@@ -1,11 +1,9 @@
 #Auth
 
-##Check
+##[Check Email](check-email)
 
 ##Register
 
 ##Login
 
 ##Change Password
-
-##Delete
