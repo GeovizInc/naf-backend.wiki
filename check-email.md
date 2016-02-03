@@ -1,5 +1,4 @@
 # Check Email Registered
-
 `GET /api/v1/auth/email`
 
 ## Request
@@ -8,22 +7,12 @@
 *None*
 
 ### Query Parameters
-
 | Name | Type | Description |
 |------|------|-------------|
-|`key`|`type`|field descritpion|
+|`email`|`string`|email address|
 
 ### Body
-|Name|Type|Description|
-|----|----|-----------|
-|`name`|`type`|field description|
-
-*Example:*
-```json
-{
-    "key": "value"
-}
-```
+*None*
 
 ## Response
 `Status: 200 OK`
@@ -32,9 +21,18 @@
 *None*
 
 ### Body
-
+Email is registered
 ```json
 {
-    "key": "value"
+    "status": "true"
 }
+
+```
+
+Email is not registered
+```json
+{
+    "status": "false"
+}
+
 ```
