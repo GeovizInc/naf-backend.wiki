@@ -1,6 +1,6 @@
 # Login
 
-`POST /api/vi/auth/login`
+`POST /api/v1/auth/login`
 
 ## Request
 
