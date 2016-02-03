@@ -1,6 +1,6 @@
 # Register
 
-`POST /api/vi/auth/register`
+`POST /api/v1/auth/register`
 
 ## Request
 
