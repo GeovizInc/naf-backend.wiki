@@ -16,6 +16,7 @@
 * [Add lecture](add-lecture)
 * [Update Lecture ](update-lecture-profile)
 * [Delete lecture](delete-lecture)
+
 ## Lecture
 * [Get lecture profile](get-lecture-profile)
 * [Add lecture](add-lecture)
