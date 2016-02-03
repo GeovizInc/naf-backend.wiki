@@ -1,6 +1,6 @@
 #API Documentation
 
-##(Auth)[Auth]
+##[Auth](Auth)
 
 ##Lecture
 
