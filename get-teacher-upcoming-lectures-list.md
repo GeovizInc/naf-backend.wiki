@@ -48,6 +48,6 @@
         "time": "2016-03-04 12:30 UTC",
         "description": "Lecture Description",
         "imageLink": "http://flickr.com/123"
-    },
+    }
 ]
 ```
