@@ -20,14 +20,13 @@
 **userType field must be one of following:**
 * attendee
 * presenter
-* teacher
 
 *Example:*
 ```json
 {
-    "email": "teacher@example.com",
+    "email": "presenter@example.com",
     "password": "password",
-    "userType": "teacher"
+    "userType": "presenter"
 }
 ```
 
@@ -43,8 +42,8 @@
 ```json
 {
     "_id": "559c1312d3c42e680136e7c2",
-    "email": "teacher@example.com",
-    "userType": "teacher",
+    "email": "presenter@example.com",
+    "userType": "presenter",
     "teacher": "56b22a701e9093505c46981f",
 }
 ```
