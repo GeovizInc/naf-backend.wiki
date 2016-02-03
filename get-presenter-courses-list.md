@@ -31,19 +31,19 @@
     {
         "_id": "56b22a701e9093505c46981f",
         "name": "Course Name",
-        "description": "Course Description"
+        "description": "Course Description",
         "imageLink": "http://flickr.com/123"
     },
     {
         "_id": "56b22a701e9093505c46981f",
         "name": "Course Name",
-        "description": "Course Description"
+        "description": "Course Description",
         "imageLink": "http://flickr.com/123"
     },
     {
         "_id": "56b22a701e9093505c46981f",
         "name": "Course Name",
-        "description": "Course Description"
+        "description": "Course Description",
         "imageLink": "http://flickr.com/123"
     }
 ]
