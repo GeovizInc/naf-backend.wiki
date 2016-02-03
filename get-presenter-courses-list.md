@@ -10,7 +10,9 @@
 |`Authorization`|`Bearer %JWT%`|Authorization JSON Web Token|
 
 ### Query Parameters
-*None*
+| Name | Type | Description |
+|------|------|-------------|
+|`presenter_id`|`string`|Presenter id|
 
 ### Body
 *None*
