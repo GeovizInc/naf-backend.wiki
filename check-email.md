@@ -1,5 +1,5 @@
 # Check Email Registered
-`GET /api/v1/auth/email`
+`GET /api/v1/auth/email/:email`
 
 ## Request
 
