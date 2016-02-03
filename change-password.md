@@ -5,6 +5,7 @@
 ## Request
 
 ### Header
+|Name|Value|Description|
 |----|-----|-----------|
 |`Authorization`|`Bearer %JWT%`|Authorization JSON Web Token|
 
