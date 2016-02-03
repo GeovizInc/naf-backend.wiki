@@ -2,7 +2,7 @@
 
 ##Auth
 
-##Class
+##Lecture
 
 ##Course
 
