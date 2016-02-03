@@ -1,6 +1,6 @@
-# API Name
+# Register
 
-`API Path`
+`POST /api/vi/auth/register`
 
 ## Request
 
