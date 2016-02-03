@@ -1,4 +1,4 @@
-# API Name
+# Get Presenter Profile
 
 `GET /api/v1/presenter/`
 
