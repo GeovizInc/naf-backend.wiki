@@ -1,9 +1,10 @@
-##Auth
+## Auth
 * [Check Email](check-email)
 * [Register](register)
 * [Login](login)
 * [Change Password](change-password)
-##Presenter
+
+## Presenter
 * [Get profile](get-presenter-profile)
 * [Update profile](update-presenter-profile)
 * [Get teachers](get-presenter-teacher-list)
