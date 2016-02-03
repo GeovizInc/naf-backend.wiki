@@ -1,3 +1,3 @@
 ##Presenter
-* [Check presenter profile](check-presenter-profile)
+* [Get presenter profile](get-presenter-profile)
 * [Update presenter profile](update-presenter-profile)
