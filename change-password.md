@@ -1,6 +1,6 @@
 # Change Password
 
-`PUT /api/vi/auth`
+`PUT /api/v1/auth`
 
 ## Request
 
