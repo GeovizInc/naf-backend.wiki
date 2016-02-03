@@ -11,11 +11,11 @@
 * [Get courses](get-presenter-courses-list)
 * [Get upcoming lectures](get-presenter-upcoming-lectures-list)
 
-## Course
-* [Get profile](get-course-profile)
-* [Update profile](update-course-profile)
-* [Get lectures list](get-course-lectures-list)
-
+## Lecture
+* [Get profile](get-lecture-profile)
+* [Add lecture](add-lecture)
+* [Update Lecture ](update-lecture-profile)
+* [Delete lecture](delete-lecture)
 ## Lecture
 * [Get lecture profile](get-lecture-profile)
 * [Add lecture](add-lecture)
