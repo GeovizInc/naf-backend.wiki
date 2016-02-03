@@ -1,6 +1,6 @@
 # Get Presenter Profile
 
-`GET /api/v1/presenter/`
+`GET /api/v1/presenter/:presenter_id`
 
 ## Request
 
@@ -12,7 +12,7 @@
 ### Query Parameters
 | Name | Type | Description |
 |------|------|-------------|
-|`id`|`string`|Presenter id|
+|`presenter_id`|`string`|Presenter id|
 
 ### Body
 *None*
