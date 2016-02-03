@@ -31,18 +31,21 @@
     {
         "_id": "56b22a701e9093505c46981f",
         "name": "Lecture Name",
+        "time": "2016-03-04 12:30 UTC",
         "description": "Lecture Description",
         "imageLink": "http://flickr.com/123"
     },
     {
         "_id": "56b22a701e9093505c46981f",
         "name": "Lecture Name",
+        "time": "2016-03-04 12:30 UTC",
         "description": "Lecture Description",
         "imageLink": "http://flickr.com/123"
     },
     {
         "_id": "56b22a701e9093505c46981f",
         "name": "Lecture Name",
+        "time": "2016-03-04 12:30 UTC",
         "description": "Lecture Description",
         "imageLink": "http://flickr.com/123"
     },
