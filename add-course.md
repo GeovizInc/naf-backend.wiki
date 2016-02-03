@@ -16,7 +16,6 @@
 |Name|Type|Description|
 |----|----|-----------|
 |`name`|`string`|Course name|
-|`presenterId`|`string`|Presenter Id|
 |`description`|`string`|Course description|
 |`imageLink`|`string`|Course image link|
 
@@ -24,7 +23,6 @@
 ```json
 {
     "name": "course name",
-    "presenterId": "56b22a701e9093505c46981f",
     "description": "course description",
     "imageLink": "http://flickr.com/123"
 }
