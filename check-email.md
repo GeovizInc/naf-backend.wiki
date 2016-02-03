@@ -1,13 +1,11 @@
-# API Name
+# Check Email Registered
 
-`API Path`
+`GET /api/v1/auth/email`
 
 ## Request
 
 ### Header
-|Name|Value|Description|
-|----|-----|-----------|
-|`Authorization`|`Bearer %JWT%`|Authorization JSON Web Token|
+*None*
 
 ### Query Parameters
 
@@ -16,7 +14,6 @@
 |`key`|`type`|field descritpion|
 
 ### Body
-
 |Name|Type|Description|
 |----|----|-----------|
 |`name`|`type`|field description|
