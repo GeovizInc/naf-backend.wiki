@@ -31,7 +31,7 @@
     "_id": "56b22a701e9093505c46981f",
     "name": "lecture name",
     "time": "2016-02-03 11:30 UTC",
-    "description": description",
+    "description": "lecture description",
     "presenter": {
         "_id": "56b22a701e9093505c46981f",
         "name": "presenter name"
