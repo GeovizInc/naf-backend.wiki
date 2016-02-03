@@ -11,9 +11,7 @@
 * [Get courses](get-presenter-courses-list)
 * [Get upcoming lectures](get-presenter-upcoming-lectures-list)
 
-## Teacher
-* [Get teacher profile](get-teacher-profile)
-* [Update teacher profile](update-teacher-profile)
-* [Delete teacher](delete-teacher)
-* [Get courses list](get-teacher-courses-list)
-* [Get upcoming lectures list](get-teacher-upcoming-lectures-list)
+## Course
+* [Get course profile](get-course-profile)
+* [Update course profile](update-course-profile)
+* [Get lectures list](get-course-lectures-list)
