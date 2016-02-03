@@ -28,6 +28,13 @@
 ### Body
 ```json
 {
-    "key": "value"
+    "_id": "56b22a701e9093505c46981f",
+    "name": "course name",
+    "presenter": {
+        "_id": "56b22a701e9093505c46981f",
+        "name": "presenter name"
+    }
+    "description": "course description",
+    "imageLink": "http://flickr.com/123"
 }
 ```
