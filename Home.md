@@ -1,15 +1,8 @@
 #API Documentation
 
-##[Auth](Auth)
-
-##Lecture
-
-##Course
-
-##School
-
-##Search
-
-##Teacher
-
-##User
+* [Auth](Auth)
+* Presenter
+* Teacher
+* Search
+* Course
+* Lecture
