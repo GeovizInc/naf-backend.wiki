@@ -41,6 +41,7 @@
 ### Body
 ```json
 {
+    "_id": "56b22a701e9093505c46981f",
     "name": "course name",
     "presenterId": "56b22a701e9093505c46981f",
     "description": "course description",
