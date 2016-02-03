@@ -45,6 +45,6 @@
         "name": "Lecture Name",
         "description": "Lecture Description",
         "imageLink": "http://flickr.com/123"
-    },
+    }
 ]
 ```
