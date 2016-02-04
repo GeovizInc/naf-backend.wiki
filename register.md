@@ -20,6 +20,7 @@
 **userType field must be one of following:**
 * attendee
 * presenter
+* teacher
 
 *Example:*
 ```json
