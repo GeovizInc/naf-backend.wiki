@@ -39,11 +39,29 @@
 |`Authorization`|`Bearer %JWT%`|Authorization JSON Web Token|
 
 ### Body
+*Presenter*
 ```json
 {
     "_id": "559c1312d3c42e680136e7c2",
     "email": "presenter@example.com",
-    "userType": "presenter",
-    "teacher": "56b22a701e9093505c46981f",
+    "userType": "presenter"
+}
+```
+
+*Attendee*
+```json
+{
+    "_id": "559c1312d3c42e680136e7c2",
+    "email": "attendee@example.com",
+    "userType": "attendee"
+}
+```
+
+*Teacher*
+```json
+{
+    "_id": "559c1312d3c42e680136e7c2",
+    "email": "teacher@example.com",
+    "userType": "teacher"
 }
 ```
