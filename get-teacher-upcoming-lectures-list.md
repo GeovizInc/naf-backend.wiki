@@ -1,6 +1,6 @@
 # Get Presenter Upcoming Lectures List
 
-`GET api/v1/presenter/:teacher_id/lectures`
+`GET api/v1/teacher/:teacher_id/lectures`
 
 ## Request
 
