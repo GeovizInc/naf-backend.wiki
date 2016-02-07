@@ -1,6 +1,6 @@
 # Get Presenter Courses List
 
-`GET api/v1/presenter/:presenter_id/courses`
+`GET api/v1/teacher/:presenter_id/courses`
 
 ## Request
 
