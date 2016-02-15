@@ -18,14 +18,15 @@
 |`name`|`string`|Lecture name|
 |`time`|`string`|Lecture time|
 |`description`|`string`|Lecture description|
-|`teacherId`|`string`|Teacher Id|
+|`teacher`|`string`|Teacher Id|
+|`presenter`|'string'|Presenter Id|
 *Example*
 ```json
 {
     "name": "lecture name",
     "time": "2016-02-03 11:30 UTC",
     "description": "lecture description",
-    "teacher": "56b22a701e9093505c46981f"
+    "teacher": "56b22a701e9093505c46981f",
     "presenter": "64b22a425e9093434c46923c"
 }
 ```
