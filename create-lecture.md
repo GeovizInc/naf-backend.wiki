@@ -19,7 +19,7 @@
 |`time`|`string`|Lecture time|
 |`description`|`string`|Lecture description|
 |`teacher`|`string`|Teacher Id|
-|`presenter`|'string'|Presenter Id|
+|`presenter`|`string`|Presenter Id|
 *Example*
 ```json
 {
