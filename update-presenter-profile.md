@@ -15,7 +15,7 @@
 ### Body
 | Name | Type | Description |
 |------|------|-------------|
-|`id`|`string`|Presenter id|
+|`_id`|`string`|Presenter id|
 |`name`|`string`|Presenter name|
 |`description`|`string`|Presenter description|
 |`imageLink`|`string`|Presenter image link|
