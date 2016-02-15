@@ -15,7 +15,7 @@
 ### Body
 | Name | Type | Description |
 |------|------|-------------|
-|`id`|`string`|Teacher id|
+|`_id`|`string`|Teacher id|
 |`name`|`string`|Teacher name|
 |`description`|`string`|Teacher description|
 |`imageLink`|`string`|Teacher image link|
