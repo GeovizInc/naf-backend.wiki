@@ -19,9 +19,9 @@
 |`name`|`string`|Lecture name|
 |`time`|`string`|Lecture time|
 |`description`|`string`|Lecture description|
-|`teacherId`|`string`|Teacher Id|
-|`videoStream`|`string`|Lecture video stream data|
-|`videoArchive`|`string`|Lecture video archive data|
+|`teacher`|`string`|Teacher Id|
+|`zoomLink`|`string`|Lecture video stream data|
+|`vimeoLink`|`string`|Lecture video archive data|
 *Example*
 ```json
 {
@@ -29,7 +29,9 @@
     "name": "lecture name",
     "time": "2016-02-03 11:30 UTC",
     "description": "lecture description",
-    "teacherId": "56b22a701e9093505c46981f"
+    "teacherId": "56b22a701e9093505c46981f",
+    "zoomLink": "http://zoom.us/1234",
+    "vimeoLink" "http://vimeo.com/1234"
 }
 ```
 
@@ -55,6 +57,8 @@
     "teacher": {
         "_id": "56b22a701e9093505c46981f",
         "name": "teacher name"
-    } 
+    },
+    "zoomLink": "http://zoom.us/1234",
+    "vimeoLink" "http://vimeo.com/1234"    
 }
 ```
