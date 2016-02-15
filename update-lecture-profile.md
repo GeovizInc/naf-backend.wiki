@@ -29,7 +29,7 @@
     "name": "lecture name",
     "time": "2016-02-03 11:30 UTC",
     "description": "lecture description",
-    "teacherId": "56b22a701e9093505c46981f",
+    "teacher": "56b22a701e9093505c46981f",
     "zoomLink": "http://zoom.us/1234",
     "vimeoLink" "http://vimeo.com/1234"
 }
