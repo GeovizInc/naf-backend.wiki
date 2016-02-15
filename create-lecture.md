@@ -22,11 +22,11 @@
 *Example*
 ```json
 {
-    "_id": "56b22a701e9093505c46981f",
     "name": "lecture name",
     "time": "2016-02-03 11:30 UTC",
     "description": "lecture description",
-    "teacherId": "56b22a701e9093505c46981f"
+    "teacher": "56b22a701e9093505c46981f"
+    "presenter": "64b22a425e9093434c46923c"
 }
 ```
 
