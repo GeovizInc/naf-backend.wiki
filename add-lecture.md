@@ -53,6 +53,7 @@
     "teacher": {
         "_id": "56b22a701e9093505c46981f",
         "name": "teacher name"
-    } 
+    },
+    "zoomLink": "http://zoom.us/1234"
 }
 ```
