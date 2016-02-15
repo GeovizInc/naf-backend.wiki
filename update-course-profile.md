@@ -23,6 +23,7 @@
 *Example:*
 ```json
 {
+    "_id": "559c1312d3c42e680136e7c2",
     "name": "course name",
     "description": "course description",
     "imageLink": "http://flickr.com/123"
