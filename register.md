@@ -17,6 +17,7 @@
 |`email`|`string`|Email address|
 |`password`|`string`|Password|
 |`userType`|`string`|User type|
+|'presenter'|'string'|Presenter Id if userType is teacher|
 **userType field must be one of following:**
 * attendee
 * presenter
