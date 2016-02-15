@@ -15,7 +15,7 @@
 ### Body
 | Name | Type | Description |
 |------|------|-------------|
-|`id`|`string`|Teacher id|
+|`_id`|`string`|Teacher id|
 
 ## Response
 `Status: 200 OK`
