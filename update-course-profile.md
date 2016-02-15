@@ -15,8 +15,8 @@
 ### Body
 |Name|Type|Description|
 |----|----|-----------|
+|`_id`|`string`|Course Id|
 |`name`|`string`|Course name|
-|`presenterId`|`string`|Presenter Id|
 |`description`|`string`|Course description|
 |`imageLink`|`string`|Course image link|
 
