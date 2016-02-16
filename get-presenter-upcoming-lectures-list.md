@@ -42,7 +42,7 @@
             "name": "Teacher name"
         }
     },
-{
+    {
         "_id": "56b22a701e9093505c46981f",
         "name": "Lecture Name",
         "description": "Lecture Description",
@@ -56,7 +56,7 @@
             "name": "Teacher name"
         }
     },
-{
+    {
         "_id": "56b22a701e9093505c46981f",
         "name": "Lecture Name",
         "description": "Lecture Description",
