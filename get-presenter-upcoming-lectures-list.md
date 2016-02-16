@@ -32,19 +32,43 @@
         "_id": "56b22a701e9093505c46981f",
         "name": "Lecture Name",
         "description": "Lecture Description",
-        "imageLink": "http://flickr.com/123"
+        "time": "2016-02-15 23:00 UTC",
+        "course": {
+            "_id": "559c1312d3c42e680136e7c2",
+            "name": "Course name"
+        },
+        "teacher": {
+            "_id": "559c1312d3c42e680136e7c2",
+            "name": "Teacher name"
+        }
     },
-    {
+{
         "_id": "56b22a701e9093505c46981f",
         "name": "Lecture Name",
         "description": "Lecture Description",
-        "imageLink": "http://flickr.com/123"
+        "time": "2016-02-15 23:00 UTC",
+        "course": {
+            "_id": "559c1312d3c42e680136e7c2",
+            "name": "Course name"
+        },
+        "teacher": {
+            "_id": "559c1312d3c42e680136e7c2",
+            "name": "Teacher name"
+        }
     },
-    {
+{
         "_id": "56b22a701e9093505c46981f",
         "name": "Lecture Name",
         "description": "Lecture Description",
-        "imageLink": "http://flickr.com/123"
+        "time": "2016-02-15 23:00 UTC",
+        "course": {
+            "_id": "559c1312d3c42e680136e7c2",
+            "name": "Course name"
+        },
+        "teacher": {
+            "_id": "559c1312d3c42e680136e7c2",
+            "name": "Teacher name"
+        }
     }
 ]
 ```
